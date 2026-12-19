@@ -1,0 +1,200 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
+
+:root {
+  --primary-color: black;
+  --secondary-color: #C9A34D;
+  --text-color: white;
+  --extra-color: #171612;
+}
+
+body {
+    margin: 0px;
+    font-family: Arial, sans-serif;
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+}
+
+.title h1{
+    color: #F5F0E5;
+    font-family: "Cormorant Garamond", "Serif";
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    font-size: 14px;
+    padding-top: 10px;
+    margin-bottom: 10px;
+}
+
+img {
+  max-width: 100px;
+  height: auto;
+}
+
+a {
+    display: block;
+    color: var(--text-color);
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.menu-icon {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.menu-icon a {
+    display: inline;
+    justify-content: space-between;
+    margin-left: 10px;
+}
+
+.first{
+    display: flex;
+    flex-direction: row;
+    text-decoration: none;
+    justify-content: space-between;
+    background-color: black;
+}
+
+.first-left {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-left: 10px;
+    margin-right: 100px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.first-left *{
+    margin-top: 0px;
+}
+
+.first-left p {
+    font-size: 12px;
+    color: var(--secondary-color);
+}
+
+.first-left h1 {
+    font-size: 76px;
+    color: var(--text-color);
+    font-family: "Cormorant Garamond", serif;
+    margin-top: 0px;
+}
+
+.first-left h2 {
+    font-size: 18px;
+    color: #918C80;
+    font-family: "Montserrat", serif;
+}
+
+.first-right {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    align-items: center;
+    background-color: #171612;
+    border: #403829 1px solid;
+    width: 500px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.first-right p {
+    font-size: 12px;
+    color: #918C80;
+}
+
+.first-right h1 {
+    font-size: 100px;
+    color: var(--secondary-color);
+    font-family: "Cormorant Garamond", serif;
+}
+
+.second p {
+    font-size: 12px;
+    color: var(--secondary-color);
+    text-align: center;
+    font-size: 12px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+li{
+    border: 1px #403829 solid;
+    color: var(--text-color);
+    font-size: 10px;
+}
+
+@media (max-width: 768px) {
+    .menu-links {
+        display: none;
+    }
+
+    .first {
+        flex-direction: column;
+    }
+
+    .first-left, .first-right {
+        width: 100%;
+    }
+
+    .menu-icon {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .conf{
+        margin: 10px;
+    }
+
+    .load{
+        width: 100%;
+        margin: 10px;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .load p{
+        justify-content: center;
+        align-items: center;
+        font-size: 15px;
+        width: 100%;
+    }
+
+    .load img{
+        display: inline;
+        width: 50px;
+    }
+}
+
+.veri{
+    border: 1px solid var(--secondary-color);
+    border-radius: 10px;
+}
+
+.veri h2{
+    color: #918C80;
+}
+
+.veri hr{
+    width: 100%;
+    border: 1px solid var(--secondary-color);
+}
+
+.conf *{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+* {
+    box-sizing: border-box;
+}
